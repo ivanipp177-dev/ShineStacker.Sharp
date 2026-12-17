@@ -53,6 +53,4 @@ ShineStackerResult result = await ShineStackerEngine.StackAsync(frames, progress
 
 `result.Pixels` is `Bgr24` with stride `width * 3`. `FrameCount` is the number of input frames. `FramesUsed` is the number that remained after alignment. Frames that cannot be aligned are skipped, not blended.
 
-## Publish
 
-The contents of this folder are the root of the public repository. Publish the source, the license, and the notice. Do not add `bin`, `obj`, or built DLLs. Do not add the Shine Stacker logo.
